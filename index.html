@@ -121,10 +121,10 @@
     font-family:'Poppins'; font-size:.5rem; text-transform:uppercase; letter-spacing:.06em; color:var(--maroon-deep); margin-top:2px; text-align:center; line-height:1.1; display:block;
   }
   @media (max-width:480px){
-    .countdown-timer{ gap:4px; }
-    .countdown-unit{ min-width:38px; padding:6px 4px 5px; }
-    .countdown-unit .num{ font-size:1rem; }
-    .countdown-unit .lbl{ font-size:.38rem; }
+    .countdown-timer{ gap:5px; }
+    .countdown-unit{ min-width:46px; padding:6px 6px 5px; }
+    .countdown-unit .num{ font-size:1.15rem; }
+    .countdown-unit .lbl{ font-size:.42rem; }
   }
   .invite-hero .eyebrow{ color:var(--gold-pale); font-family:'Cormorant Garamond'; font-style:italic; font-size:1rem; margin-top:22px; opacity:.85; }
 
@@ -526,10 +526,6 @@
         <span class="lbl">Hours</span>
       </div>
       <div class="countdown-unit">
-        <span class="num" id="cdMinutes">--</span>
-        <span class="lbl">Mins</span>
-      </div>
-      <div class="countdown-unit">
         <span class="num" id="cdSeconds">--</span>
         <span class="lbl">Secs</span>
       </div>
@@ -577,8 +573,8 @@
       <p class="day-heading">February 15</p>
       <div class="event-grid">
         <div class="event">
-          <p class="ev-time">1:00 PM</p>
-          <h3>Haldi &amp; Mehendi</h3>
+          <p class="ev-time">2:00 PM</p>
+          <h3>Haldi</h3>
           <p>Henna, turmeric, and the first of many family dance-offs.</p>
           <p class="ev-wear"><strong>Wear:</strong> Yellows, greens, or any bright colour you like, in fabrics you don't mind staining: turmeric doesn't wash out easily!</p>
         </div>
@@ -597,16 +593,16 @@
       <p class="day-heading">February 16</p>
       <div class="event-grid">
         <div class="event">
-          <p class="ev-time">12:00 PM</p>
+          <p class="ev-time">11:00 AM</p>
           <h3>Janti / Baraat</h3>
           <p>The groom's procession arrives in style, drums and all.</p>
           <p class="ev-wear"><strong>Wear:</strong> Vibrant traditional wear &amp; comfortable footwear: you'll be dancing in the procession!</p>
         </div>
         <div class="event">
           <p class="ev-time">4:00 PM onwards</p>
-          <h3>Wedding Ceremony</h3>
+          <h3>Phera / Wedding Ceremony</h3>
           <p>Traditional rites under the mandap, followed by blessings.</p>
-          <p class="ev-wear"><strong>Wear:</strong> Formal traditional attire in rich jewel tones: sarees, lehengas, sherwanis &amp; suits. Please avoid white &amp; black.</p>
+          <p class="ev-wear"><strong>Wear:</strong> Formal traditional attire in rich jewel tones: sarees, lehengas, sherwanis &amp; suits.</p>
         </div>
       </div>
       <p class="note">*You won't go hungry: food will be served at each of these celebrations.</p>
@@ -651,8 +647,8 @@
         </ul>
       </div>
 
-      <div class="info-card">
-        <div class="icon-title">
+      <div class="info-card accordion-card">
+        <button type="button" class="accordion-header">
           <div class="icon">
             <svg width="20" height="20" viewBox="0 0 40 40" aria-hidden="true">
               <rect x="6" y="18" width="28" height="12" fill="none" stroke="#4F1219" stroke-width="1.6"/>
@@ -661,22 +657,33 @@
             </svg>
           </div>
           <h3>Accommodation</h3>
+          <svg class="accordion-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="#4F1219" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="accordion-body">
+          <div class="accordion-body-inner">
+            <p>Saraca Hotel is a beautiful but small property (just a handful of rooms!), so we've kept these for family. We wish we could have hosted everyone! If we've already been in touch about your stay, you're all set. For everyone else, thank you so much for making your own arrangements. Lucknow has some wonderful options just a short drive away: <strong>Wyndham Garden Lucknow City Center</strong>, <strong>Taj Palace</strong>, <strong>Taj Mahal Lucknow</strong>, <strong>Hyatt</strong>, <strong>Hilton</strong>, <strong>Renaissance Lucknow</strong>, and <strong>Fairfield by Marriott Lucknow</strong>.</p>
+            <p>Uber works well all across Lucknow and is very reasonably priced, so getting between your hotel and the venue is easy.</p>
+          </div>
         </div>
-        <p>Saraca Hotel is a beautiful but small property (just a handful of rooms!), so we've kept these for family. Everyone else, we kindly ask you to book your own stay, and Lucknow has some wonderful options just a short drive away: <strong>Taj Palace</strong>, <strong>Taj Mahal Lucknow</strong>, <strong>Hyatt</strong>, <strong>Hilton</strong>, <strong>Renaissance Lucknow</strong>, and <strong>Fairfield by Marriott Lucknow</strong>. If you'd like more space or a longer stay, Airbnbs are plentiful around Hazratganj and Gomti Nagar.</p>
-        <p>Uber works well all across Lucknow and is very reasonably priced, so getting between your hotel and the venue is easy.</p>
       </div>
 
-      <div class="info-card">
-        <div class="icon-title">
+      <div class="info-card accordion-card">
+        <button type="button" class="accordion-header">
           <div class="icon">
             <svg width="20" height="20" viewBox="0 0 40 40" aria-hidden="true">
               <path d="M20 6c4 4 6 8 6 12a6 6 0 1 1-12 0c0-4 2-8 6-12Z" fill="none" stroke="#4F1219" stroke-width="1.8"/>
             </svg>
           </div>
           <h3>Food &amp; drink</h3>
+          <svg class="accordion-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="#4F1219" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="accordion-body">
+          <div class="accordion-body-inner">
+            <p>In keeping with family tradition, this will be an <strong>alcohol-free</strong> celebration, with vegetarian options at every meal. Thank you for celebrating with us in that spirit.</p>
+            <p>That said, if a mysterious flask happens to appear under a table at some point during the Sangeet, we make no promises about what's in it&hellip; and we definitely didn't see anything.</p>
+            <p>If you have any dietary requirements, we ask you to please let us know so we can make arrangements accordingly.</p>
+          </div>
         </div>
-        <p>In keeping with family tradition, this will be an <strong>alcohol-free</strong> celebration, with vegetarian options at every meal. Thank you for celebrating with us in that spirit.</p>
-        <p>That said, if a mysterious flask happens to appear under a table at some point during the Sangeet, we make no promises about what's in it&hellip; and we definitely didn't see anything.</p>
       </div>
 
       <div class="info-card accordion-card">
@@ -899,8 +906,8 @@
     <button class="contribute-close" id="closeContribute" aria-label="Close">&times;</button>
     <h3>Ways to Contribute</h3>
     <div class="contribute-option">
-      <span class="label">Twint</span>
-      <span class="value">+41 779106399</span>
+      <span class="label">UPI ID</span>
+      <span class="value">8419837535@yescred</span>
     </div>
     <div class="contribute-option">
       <span class="label">Revolut</span>
@@ -927,7 +934,6 @@
     var weddingDate = new Date('2027-02-15T00:00:00');
     var daysEl = document.getElementById('cdDays');
     var hoursEl = document.getElementById('cdHours');
-    var minsEl = document.getElementById('cdMinutes');
     var secsEl = document.getElementById('cdSeconds');
     var timerEl = document.getElementById('countdownTimer');
 
@@ -945,12 +951,10 @@
       var totalSeconds = Math.floor(diff / 1000);
       var days = Math.floor(totalSeconds / 86400);
       var hours = Math.floor((totalSeconds % 86400) / 3600);
-      var minutes = Math.floor((totalSeconds % 3600) / 60);
       var seconds = totalSeconds % 60;
 
       if (daysEl) daysEl.textContent = days;
       if (hoursEl) hoursEl.textContent = hours;
-      if (minsEl) minsEl.textContent = minutes;
       if (secsEl) secsEl.textContent = seconds;
     }
 
@@ -1020,7 +1024,7 @@
 </script>
 
 <script>
-  var SITE_PASSWORD = "goodvibe";
+  var SITE_PASSWORDS = ["goodvibe", "goodvibes"];
   var envelopeOverlay = document.getElementById('envelopeOverlay');
   var envHint = document.getElementById('envHint');
   var envForm = document.getElementById('envPasswordForm');
@@ -1053,8 +1057,8 @@
 
     envForm.addEventListener('submit', function(e){
       e.preventDefault();
-      var entered = envInput.value.trim().toLowerCase();
-      if (entered === SITE_PASSWORD) {
+      var entered = envInput.value.replace(/\s+/g, '').toLowerCase();
+      if (SITE_PASSWORDS.indexOf(entered) !== -1) {
         envError.textContent = '\u00a0';
         openEnvelope();
       } else {
